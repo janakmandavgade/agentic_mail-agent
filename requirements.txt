@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+langgraph
+langchain-google-genai
+google-api-python-client
