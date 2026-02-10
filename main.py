@@ -383,12 +383,12 @@ class MailAgent:
             interrupt_before=["send_email_node"],
         )
 
-
+FRONTEND_URL = os.getenv("FRONTEND_URL")
 agent = MailAgent()
 app = FastAPI(title="Mail Co-Agent")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[FRONTEND_URL],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
