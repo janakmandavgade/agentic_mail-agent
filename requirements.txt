@@ -4,4 +4,5 @@ python-dotenv
 requests
 langgraph
 langchain-google-genai
+langchain-groq
 google-api-python-client
