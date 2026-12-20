@@ -2,7 +2,9 @@ fastapi
 uvicorn[standard]
 python-dotenv
 requests
+certifi
 langgraph
+langchain-core
+langchain-openai
 langchain-google-genai
 langchain-groq
-google-api-python-client
